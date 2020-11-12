@@ -53,4 +53,6 @@ mvn clean install
 
 ### Run
 ```bash
+# in JOCLSamples
+java -cp target/jocl-samples-0.0.1-SNAPSHOT.jar org.jocl.samples.JOCLSample
 ```
